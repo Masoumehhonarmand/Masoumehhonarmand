@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Masoumeh Honarmand</h1>
+<h1 align="center">Hi, I'm Masoumeh Honarmand</h1>
 <h3 align="center">Front-End Developer | Software Engineering Student</h3>
 
 <p align="center">
@@ -27,5 +27,5 @@
 ### ⚡ Skills & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,git,github,gitlab,vscode" alt="My Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=js,react,typscript,html,css,git,github,gitlab,vscode" alt="My Tech Stack" />
 </p>
