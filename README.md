@@ -18,7 +18,7 @@
 
 ### 🚀 Overview
 - 🎓 **Education:** Pursuing a Bachelor's Degree in Software Engineering.
-- 💻 **Specialization:** Front-End Web Development (HTML, CSS, JavaScript, React, Next.js).
+- 💻 **Specialization:** Front-End Web Development (HTML, CSS, JavaScript, React, TypeScript).
 - 🎯 **Current Focus:** Building scalable front-end solutions, learning best practices, and working on personal projects.
 - 🧠 **Interests:** Mindful programming, meditation, UI/UX consistency, and continuous learning.
 
